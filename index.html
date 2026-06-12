@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+    @page {
+        size: A4;
+        margin: 20mm 15mm;
+        background-color: #ffffff;
+        @bottom-right {
+            content: "Page " counter(page) " of " counter(pages);
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            font-size: 9pt;
+            color: #718096;
+        }
+        @bottom-left {
+            content: "Grade 10 ICSE Physics — Current Electricity";
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            font-size: 9pt;
+            color: #718096;
+        }
+    }
+    body {
+        font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        color: #2d3748;
+        line-height: 1.6;
+        font-size: 10.5pt;
+        margin: 0;
+        padding: 0;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    .header-table { width: 100%; border-collapse: collapse; margin-bottom: 25px; }
+    .header-table td { padding: 4px 0; vertical-align: bottom; }
+    .title { font-size: 18pt; font-weight: bold; color: #1a365d; text-transform: uppercase; letter-spacing: 0.5px; margin: 0; padding-bottom: 5px; border-bottom: 2px solid #2b6cb0; }
+    .meta-text { font-size: 11pt; font-weight: 600; color: #4a5568; }
+    .meta-line { border-bottom: 1px solid #a0aec0; display: inline-block; width: 180px; }
+    h2 { font-size: 12pt; color: #2b6cb0; background-color: #ebf8ff; padding: 6px 12px; margin-top: 25px; margin-bottom: 15px; border-left: 4px solid #3182ce; page-break-after: avoid; }
+    p.instruction { font-style: italic; color: #4a5568; margin-bottom: 15px; }
+    .match-table { width: 100%; border-collapse: collapse; margin: 15px 0 25px 0; }
+    .match-table th { background-color: #2d3748; color: #ffffff; font-weight: 600; font-size: 10pt; padding: 10px; text-align: left; border: 1px solid #2d3748; }
+    .match-table td { padding: 12px 10px; border: 1px solid #cbd5e0; font-size: 10.5pt; }
+    .math { font-family: 'Times New Roman', Times, serif; font-style: italic; font-weight: bold; color: #1a365d; }
+    .math-block { text-align: center; margin: 12px 0; font-size: 11.5pt; }
+    .poe-box { border: 1px solid #cbd5e0; border-radius: 4px; padding: 15px; margin-bottom: 15px; background-color: #f7fafc; }
+    .poe-label { font-weight: bold; color: #2c5282; text-transform: uppercase; font-size: 9.5pt; display: block; margin-top: 10px; margin-bottom: 5px; }
+    .write-line { border-bottom: 1px dashed #718096; height: 24px; margin-bottom: 8px; }
+    .problem-box { border: 1px solid #e2e8f0; border-left: 4px solid #4a5568; padding: 15px; margin-bottom: 20px; background-color: #ffffff; page-break-inside: avoid; }
+    .problem-title { font-weight: bold; color: #2d3748; margin-bottom: 8px; font-size: 11pt; }
+    .step-list { margin-left: 5px; padding-left: 15px; }
+    .step-item { margin-bottom: 12px; }
+    .fill-blank { display: inline-block; border-bottom: 1px solid #4a5568; width: 120px; text-align: center; height: 18px; }
+    .fill-blank-wide { display: inline-block; border-bottom: 1px solid #4a5568; width: 250px; text-align: center; height: 18px; }
+    .fill-blank-short { display: inline-block; border-bottom: 1px solid #4a5568; width: 40px; text-align: center; height: 18px; }
+</style>
+</head>
+<body>
+    <table class="header-table">
+        <tr><td colspan="2"><div class="title">Current Electricity Interactive Worksheet</div></td></tr>
+        <tr>
+            <td style="padding-top: 15px;"><span class="meta-text">Name:</span> <div class="meta-line" style="width: 250px;"></div></td>
+            <td style="padding-top: 15px; text-align: right;"><span class="meta-text">Date:</span> <div class="meta-line" style="width: 150px;"></div></td>
+        </tr>
+        <tr>
+            <td><span class="meta-text">Chapter:</span> <span style="color: #4a5568;">Current Electricity (Foundations)</span></td>
+            <td style="text-align: right;"><span class="meta-text">Grade:</span> <span style="color: #4a5568;">X ICSE</span></td>
+        </tr>
+    </table>
+
+    <h2>Part 1: The Unit Match Challenge</h2>
+    <p class="instruction">Draw a straight line connecting the physical quantity to its correct conceptual definition, its standard SI unit, and its alternative fundamental unit breakdown.</p>
+    <table class="match-table">
+        <thead>
+            <tr>
+                <th style="width: 30%;">Physical Quantity</th>
+                <th style="width: 24%;">Conceptual Definition</th>
+                <th style="width: 20%;">Standard Unit</th>
+                <th style="width: 26%;">Broken-Down Unit</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td><strong>1. Electric Charge</strong></td><td>A. Work done per unit charge</td><td>X. Volt</td><td>P. Joules / Coulomb</td></tr>
+            <tr><td><strong>2. Electric Current</strong></td><td>B. Product of current &amp; time</td><td>Y. Coulomb</td><td>Q. Coulomb / Second</td></tr>
+            <tr><td><strong>3. Potential Difference</strong></td><td>C. Rate of flow of charge</td><td>Z. Ampere</td><td>R. Ampere &times; Second</td></tr>
+        </tbody>
+    </table>
+
+    <h2>Part 2: Predict-Observe-Explain (POE) Lab Activity</h2>
+    <p class="instruction">Open the <strong>PhET Circuit Construction Kit (DC)</strong> on your digital device. Set up a simple circuit containing 1 battery, 1 switch, and 1 lightbulb in a closed loop.</p>
+    <div class="poe-box">
+        <div class="problem-title">Scenario A: Modifying the Energy Driver</div>
+        <span class="poe-label">Predict:</span>
+        <p style="margin: 0 0 5px 0;">If you click on the battery icon and adjust its voltage setting upwards from <span class="math">9&nbsp;V</span> to <span class="math">18&nbsp;V</span>, what will happen to the physical speed of the moving electrons?</p>
+        <div class="write-line"></div><div class="write-line"></div>
+        <span class="poe-label">Observe:</span>
+        <p style="margin: 0 0 5px 0;">Execute the alteration inside the simulation. What changes do you observe regarding the flow speed of the electrons and the visual brightness output of the lightbulb?</p>
+        <div class="write-line"></div><div class="write-line"></div>
+        <span class="poe-label">Explain:</span>
+        <p style="margin: 0 0 12px 0;">Synthesize your observation into a formal scientific statement by filling in the missing technical terms:</p>
+        <div style="line-height: 2;">
+            Increasing the battery voltage implies that more <div class="fill-blank-wide"></div> is executed per unit charge, which directly amplifies the net structural flow rate of charges over time, thereby increasing the total active <div class="fill-blank-wide"></div> established across the conductor.
+        </div>
+    </div>
+
+    <h2>Part 3: Scaffolded Board Numericals (ICSE Exam Pattern)</h2>
+    <p class="instruction">Solve the standard problems below by setting up the appropriate physics equations. Ensure all numerical steps are distinct.</p>
+    <div class="problem-box">
+        <div class="problem-title">Problem 1: The Electron Counter</div>
+        <p style="margin-top: 0; margin-bottom: 12px;">A metallic conductor has acquired a net static negative charge evaluated at <span class="math">3.2 &times; 10^{-17}&nbsp;C</span>. Calculate the total absolute number of excess electrons that have accumulated on this conductor. (Take elementary charge value <span class="math">e = 1.6 &times; 10^{-19}&nbsp;C</span>).</p>
+        <div class="step-list">
+            <div class="step-item">
+                <strong>Step 1: Extract Given Parameters &amp; Required Variable</strong><br>
+                &bull; Given Charge = <div class="fill-blank"></div> <span class="math">C</span><br>
+                &bull; Value of elementary electron charge = <div class="fill-blank"></div> <span class="math">C</span><br>
+                &bull; Target variable to find = <div class="fill-blank"></div>
+            </div>
+            <div class="step-item">
+                <strong>Step 2: State the Formula and Rearrange to Isolate Target</strong>
+                <div class="math-block" style="margin-top: 15px; margin-bottom: 15px;">
+                    Primary Formula: <div class="fill-blank" style="width: 150px;"></div> &rArr; Isolated Target: <div class="fill-blank" style="width: 150px;"></div>
+                </div>
+            </div>
+            <div class="step-item">
+                <strong>Step 3: Execute Algebra &amp; Power Rules</strong>
+                <div class="math-block">Substitution: Required Ratio =  <div class="fill-blank" style="width: 250px; border-bottom: 1px solid #000;"></div></div>
+                <div class="math-block">Algebraic Breakdown =  ( <div class="fill-blank-short"></div> / <div class="fill-blank-short"></div> ) &times; 10^{ ( <div class="fill-blank-short" style="width: 30px;"></div> ) - ( <div class="fill-blank-short" style="width: 30px;"></div> ) }</div>
+                <div class="math-block">Result = <div class="fill-blank-short"></div> &times; 10^{ <div class="fill-blank-short" style="width: 25px;"></div> }</div>
+            </div>
+            <div class="step-item">
+                <strong>Step 4: Final Assertive Conclusion Statement</strong><br>
+                The total number of excess electrons residing on the given conductor is evaluated to be exactly <div class="fill-blank-wide"></div>.
+            </div>
+        </div>
+    </div>
+
+    <div class="problem-box">
+        <div class="problem-title">Problem 2: The Flow Rate Controller</div>
+        <p style="margin-top: 0; margin-bottom: 12px;">A steady current of exactly <span class="math">2&nbsp;mA</span> travels through the dynamic cross-section of a copper circuit wire for a continuous duration of <span class="math">2&nbsp;minutes</span>. Determine the net macroscopic quantity of charge that passes through this boundary.</p>
+        <div class="step-list">
+            <div class="step-item">
+                <strong>Step 1: Metric Prefix Conversions to Standard SI Units</strong><br>
+                &bull; Current in standard units = <span class="math">2&nbsp;mA = 2 &times; 10^{ <div class="fill-blank-short" style="width: 25px;"></div> }&nbsp;A</span><br>
+                &bull; Time in standard units = <span class="math">2&nbsp;minutes = 2 &times; <div class="fill-blank-short"></div>&nbsp;seconds = <div class="fill-blank"></div>&nbsp;s</span>
+            </div>
+            <div class="step-item">
+                <strong>Step 2: State the Formula and Rearrange to Isolate Target</strong>
+                <div class="math-block" style="margin-top: 15px; margin-bottom: 15px;">
+                    Primary Formula: <div class="fill-blank" style="width: 150px;"></div> &rArr; Isolated Target: <div class="fill-blank" style="width: 150px;"></div>
+                </div>
+            </div>
+            <div class="step-item">
+                <strong>Step 3: Execute Numerical Product Multiplication</strong>
+                <div class="math-block">Substitution: Target value = ( <div class="fill-blank-wide" style="width: 180px;"></div> ) &times; ( <div class="fill-blank-wide" style="width: 180px;"></div> )</div>
+                <div class="math-block">Calculated Result = <div class="fill-blank"></div> &nbsp; Coulombs</div>
+            </div>
+        </div>
+    </div>
+
+    <h2>Part 4: The 60-Second Industrial Connection Case Study</h2>
+    <p class="instruction"><strong>Engineering Application Question:</strong> While your domestic utility electricity meter monitors energy metrics, industrial storage battery banks measure aggregate storage cell capacity utilizing a compound unit called <strong>Ampere-hours (Ah)</strong>. Based on unit dimensional analysis, prove mathematically which base physical quantity an "Ampere-hour" monitors. Show your complete proof steps.</p>
+    <div style="margin-top: 15px;">
+        <span style="font-weight: bold; color: #2d3748; font-size: 10pt;">Your Dimensional Proof Steps:</span>
+        <div class="write-line" style="margin-top: 10px;"></div><div class="write-line"></div><div class="write-line"></div><div class="write-line"></div>
+    </div>
+</body>
+</html>
